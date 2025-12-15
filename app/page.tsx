@@ -30,7 +30,7 @@ export default function Home() {
             View Portfolio
           </a>
           <a
-            href={`mailto:${siteConfig.contact.email}`}
+            href="/quote"
             className="inline-flex items-center justify-center px-8 py-3 text-base font-medium rounded-full border border-border text-foreground hover:bg-background-light transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
           >
             Get a Quote
